@@ -21,6 +21,7 @@
 | **[langgraph-fraud-detection](https://github.com/MONISMALIK1/langgraph-fraud-detection)** | Tiered fraud-detection agent: rule engine, anomaly scoring, and a Claude analyst for gray-zone transactions. |
 | **[axxion-aios-orchestrator](https://github.com/MONISMALIK1/axxion-aios-orchestrator)** | Reference implementation of an agentic claims operating system — scoped agents, grounded verification, risk-tiered human gate, hash-chained audit trail. |
 | **[ai-dungeon-game](https://github.com/MONISMALIK1/ai-dungeon-game)** | A text adventure with no hand-written branching logic — every turn, [TypeSafe AI's Jev](https://typesafe.ai) model returns typed, calibrated decisions (`choice`/`score`/`noul` — never prose) that deterministically drive HP, inventory, and a room-gated win condition. **[Decision-making + real run results documented.](https://github.com/MONISMALIK1/ai-dungeon-game/blob/main/DECISION_MAKING.md)** |
+| **[jev-crypto-advisor](https://github.com/MONISMALIK1/jev-crypto-advisor)** *(private — happy to share access)* | Same decision model applied to real stakes: pulls live crypto market data, then Jev returns a calibrated buy/sell/hold probability, a conviction score, and a volatility-adjusted position size — never a generated justification, never a placed trade. **11 hermetic tests, MIT-licensed.** |
 
 ---
 
