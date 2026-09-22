@@ -20,6 +20,7 @@
 | **[quant-agent](https://github.com/MONISMALIK1/quant-agent)** | Adaptive, self-supervising paper-trading crypto system with a 9-layer risk pipeline. **81 tests + walk-forward backtest** — and honest in the README about what isn't yet statistically significant. |
 | **[langgraph-fraud-detection](https://github.com/MONISMALIK1/langgraph-fraud-detection)** | Tiered fraud-detection agent: rule engine, anomaly scoring, and a Claude analyst for gray-zone transactions. |
 | **[axxion-aios-orchestrator](https://github.com/MONISMALIK1/axxion-aios-orchestrator)** | Reference implementation of an agentic claims operating system — scoped agents, grounded verification, risk-tiered human gate, hash-chained audit trail. |
+| **[ai-dungeon-game](https://github.com/MONISMALIK1/ai-dungeon-game)** | A text adventure with no hand-written branching logic — every turn, [TypeSafe AI's Jev](https://typesafe.ai) model returns typed, calibrated decisions (`choice`/`score`/`noul` — never prose) that deterministically drive HP, inventory, and a room-gated win condition. **[Decision-making + real run results documented.](https://github.com/MONISMALIK1/ai-dungeon-game/blob/main/DECISION_MAKING.md)** |
 
 ---
 
