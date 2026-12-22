@@ -88,7 +88,7 @@ I research a company's real, evidenced problem — then build a working prototyp
 
 ## Low-resource NLP
 
-[Kashmiri-tts-model](https://github.com/MONISMALIK1/Kashmiri-tts-model) — text-to-speech for Kashmiri, a low-resource language
+Kashmiri-tts-model — text-to-speech for Kashmiri, a low-resource language
 
 ## Computer vision
 
