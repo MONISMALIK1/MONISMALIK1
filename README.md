@@ -2,7 +2,7 @@
 
 # Hi, I'm Monis Malik
 
-**AI / GenAI Engineer · Dubai, UAE** — I build LLM agents and explainable decision systems for real businesses, and I implement the research papers behind them from scratch.
+**AI / GenAI Engineer · Dubai, UAE** — I build LLM agents and decision systems that show their evidence, and I rebuild the underlying methods from scratch to understand them.
 
 **Open to AI / GenAI Engineer roles — UAE or remote.**
 
@@ -12,21 +12,54 @@
 
 ## Featured
 
-| Project | Why it's worth a look |
+| Project | What it is |
 |---|---|
-| **[topology-bench](https://github.com/MONISMALIK1/topology-bench)** | Does wiring agents together actually beat one agent, once you count the cost? Runs the same tasks through four setups (single agent, pipeline, orchestrator, debate) on one model and reports success rate, cost per correct answer and time. A paired exact test against the single agent shows whether a "better" setup really is, and the cost cap stops every setup on the same tasks. **58 offline tests, Python stdlib only, MIT-licensed.** |
-| **[data-refinery](https://github.com/MONISMALIK1/data-refinery)** | LangGraph pipeline that turns messy mixed-format files into governed, PII-safe, AI-ready datasets — DuckDB warehouse, lineage, quarantine. **34 offline tests + CI, MIT-licensed.** |
-| **[agentic-support-desk](https://github.com/MONISMALIK1/agentic-support-desk)** | Bilingual (Arabic/English) support-ticket triage split across four scoped agents — language, classification, response, escalation — each with a visible reasoning trace, so a support lead can see *why* a ticket was auto-answered or escalated. **Zero-dependency: Python stdlib only, MIT-licensed.** |
-| **[aml-risk-agent-bedrock](https://github.com/MONISMALIK1/aml-risk-agent-bedrock)** | Explainable transaction-risk and AML-flagging agent on AWS Bedrock: every flag names the rule that fired, the amounts and thresholds involved, and a SAR-ready narrative an analyst can file. Deterministic rules score; the LLM only writes the explanation. **37 tests + CI.** |
-| **[quant-agent](https://github.com/MONISMALIK1/quant-agent)** | Adaptive, self-supervising paper-trading crypto system with a 9-layer risk pipeline. **81 tests + walk-forward backtest** — and honest in the README about what isn't yet statistically significant. |
-| **[langgraph-fraud-detection](https://github.com/MONISMALIK1/langgraph-fraud-detection)** | Tiered fraud-detection agent: rule engine, anomaly scoring, and a Claude analyst for gray-zone transactions. |
-| **[axxion-aios-orchestrator](https://github.com/MONISMALIK1/axxion-aios-orchestrator)** | Reference implementation of an agentic claims operating system — scoped agents, grounded verification, risk-tiered human gate, hash-chained audit trail. |
-| **[ai-dungeon-game](https://github.com/MONISMALIK1/ai-dungeon-game)** | A text adventure with no hand-written branching logic — every turn, [TypeSafe AI's Jev](https://typesafe.ai) model returns typed, calibrated decisions (`choice`/`score`/`noul` — never prose) that deterministically drive HP, inventory, and a room-gated win condition. **[Decision-making + real run results documented.](https://github.com/MONISMALIK1/ai-dungeon-game/blob/main/DECISION_MAKING.md)** |
-| **[jev-crypto-advisor](https://github.com/MONISMALIK1/jev-crypto-advisor)** *(private — happy to share access)* | Same decision model applied to real stakes: pulls live crypto market data, then Jev returns a calibrated buy/sell/hold probability, a conviction score, and a volatility-adjusted position size — never a generated justification, never a placed trade. **11 hermetic tests, MIT-licensed.** |
+| **[transformer-rs](https://github.com/MONISMALIK1/transformer-rs)** | An LLM inference engine in Rust with hand-written math and no ML framework. It runs Qwen2.5-7B from a 4-bit GGUF file: parser, dequantization, tokenizer, attention, KV cache and sampling. Decodes at about 4 s per token on an 8 GB M1; a logit-level check against llama.cpp is still to do. |
+| **[topology-bench](https://github.com/MONISMALIK1/topology-bench)** | Does wiring agents together beat one agent, once you count the cost? Runs the same tasks through a single agent, a pipeline, an orchestrator and a debate, then compares success rate, cost and time with paired exact tests. 58 offline tests. |
+| **[fincakg-lite](https://github.com/MONISMALIK1/fincakg-lite)** | A re-implementation of a financial causality knowledge-graph paper (Xu & Ichise, JSAI 2024), extended with edge-level scoring. In a pilot on 33 hand-labelled sentences, adding the ontology raised recall from 55% to 86% while precision fell from 76% to 70%. |
+| **[uae-agentic-systems](https://github.com/MONISMALIK1/uae-agentic-systems)** | Agents for UAE operational problems such as construction permits, traffic-fine attribution, Emiratisation targets and district-cooling bills. Plain Python computes every figure; a gate checks the model's draft against that evidence. Uses synthetic data. |
+| **[data-refinery](https://github.com/MONISMALIK1/data-refinery)** | A LangGraph pipeline that turns mixed CSVs, PDFs and emails into typed DuckDB tables and a searchable index, with personal data redacted and uncertain files held for review. 34 offline tests and CI. |
 
----
+## Open-source contributions
 
-## Recent work (private)
+- **SurfSense** (merged): [send no citation rules when retrieval finds nothing](https://github.com/MODSetter/SurfSense/pull/2028)
+- **TruLens** (in review): [instruction-retention metric for conversations](https://github.com/truera/trulens/pull/2924)
+
+## Finance, insurance and compliance
+
+Prototypes built on public information and demo data. They are independent work, not products of any company named in them.
+
+- [aml-risk-agent-bedrock](https://github.com/MONISMALIK1/aml-risk-agent-bedrock): flags risky transactions with fixed rules, then uses Claude on AWS Bedrock to write the explanation
+- [langgraph-fraud-detection](https://github.com/MONISMALIK1/langgraph-fraud-detection): rules and anomaly scoring first, with a Claude analyst only for unclear cases
+- [vehicle-claims-demo](https://github.com/MONISMALIK1/vehicle-claims-demo): full-stack demo of UAE motor claims and underwriting, with human approval by risk level
+- [klaim-denial-shield](https://github.com/MONISMALIK1/klaim-denial-shield): checks UAE health claims for likely denial reasons before submission
+- [shariah-guard](https://github.com/MONISMALIK1/shariah-guard): grounds Shariah-related AI answers in sources and escalates to a human board
+- [quant-agent](https://github.com/MONISMALIK1/quant-agent): paper-trading research system; its README reports that the edge is not yet statistically significant
+
+## Developer tools
+
+- [prompt-guard](https://github.com/MONISMALIK1/prompt-guard): detects prompt-injection attempts before they reach a model
+- [agent-watchdog](https://github.com/MONISMALIK1/agent-watchdog): stops agents that loop or exceed a budget
+- [ai-employee-guard](https://github.com/MONISMALIK1/ai-employee-guard): limits agents to recorded facts and approved actions
+- [migration-guard](https://github.com/MONISMALIK1/migration-guard): catches dangerous database migrations in CI
+- [stripe-reconciler](https://github.com/MONISMALIK1/stripe-reconciler): compares Stripe charges with your database
+
+## Papers and algorithms from scratch
+
+- **Retrieval:** [rag](https://github.com/MONISMALIK1/rag) (Lewis et al., 2020) · [self_rag](https://github.com/MONISMALIK1/self_rag) (Asai et al., 2023)
+- **Reasoning:** [test_time_compute](https://github.com/MONISMALIK1/test_time_compute) (Snell et al., 2024)
+- **Algorithms:** [hyperloglog](https://github.com/MONISMALIK1/hyperloglog) (Flajolet et al., 2007) · [minhash_lsh](https://github.com/MONISMALIK1/minhash_lsh) (Broder, 1997; Indyk & Motwani, 1998)
+
+## Also working on
+
+- [habitat](https://github.com/MONISMALIK1/habitat): a controller that adjusts bedroom climate and light, then verifies the room got there
+- [oncotype-deesc](https://github.com/MONISMALIK1/oncotype-deesc): research prototype for breast-cancer chemotherapy decisions that abstains outside validated groups; not for clinical use
+- **Kashmiri-tts-model** (currently private): text-to-speech for Kashmiri, a low-resource language
+
+## Private work
+
+<details>
+<summary>Ten more projects, available to walk through on request</summary>
 
 These are private while in active client conversations — happy to walk through the code or share access. Email **malikk.monis@gmail.com** for details.
 
@@ -40,62 +73,13 @@ These are private while in active client conversations — happy to walk through
 - **majlis** — Bilingual (Arabic/English/Arabizi) support triage for UAE queues — redacts personal data before any model call and never auto-answers a regulator escalation.
 - **vouch** — Answers security questionnaires from what you can actually prove — adversarial drafting with a deterministic guard against over-claiming.
 
----
+Also private: **jev-crypto-advisor** — Turns live crypto market data into typed buy/sell/hold probabilities and a position size. Never places a trade.
 
-## AI prototypes for real UAE companies
-
-I research a company's real, evidenced problem — then build a working prototype slice of the solution:
-
-| Project | What it does |
-|---|---|
-| [careem-support-resolver](https://github.com/MONISMALIK1/careem-support-resolver) | AI agent that resolves Careem's #1 customer complaint (failed support) in seconds — grounded in policy + order facts, with safety guardrails. Backed by [analysis of 400 real reviews](https://github.com/MONISMALIK1/careem-feedback-analysis) |
-| [tabby-settlement-reconciler](https://github.com/MONISMALIK1/tabby-settlement-reconciler) | Diffs a merchant ledger against Tabby's BNPL settlement report — catches missing payouts and fee discrepancies, ranked by money at risk |
-| [klaim-denial-shield](https://github.com/MONISMALIK1/klaim-denial-shield) | Explainable pre-submission claim denial-risk scorer + grounded appeal agent for UAE health insurance (DHA/DOH rejection codes) |
-| [vehicle-claims-demo](https://github.com/MONISMALIK1/vehicle-claims-demo) | ClearPath Claims — full-stack demo of connected UAE motor insurance claims and underwriting pipelines sharing one knowledge base: agent clusters, red-team verification, risk-tiered human gate, hash-chained audit log |
-| [alaan-expense-agent](https://github.com/MONISMALIK1/alaan-expense-agent) | Explainable, FTA-defensible expense auto-decision engine |
-| [mamo-fairhold](https://github.com/MONISMALIK1/mamo-fairhold) | Stress-tested rolling-reserve & hold engine for a payment facilitator |
-| [ziina-fairhold](https://github.com/MONISMALIK1/ziina-fairhold) | Bounded, dated holds instead of full-account freezes for a licensed UAE payment company — holds the computed exposure, not 32x the dispute |
-| [keyper-tenant-risk](https://github.com/MONISMALIK1/keyper-tenant-risk) | Explainable tenant default-risk underwriting for rent-now-pay-later |
-| [lune-transaction-enricher](https://github.com/MONISMALIK1/lune-transaction-enricher) | Turns messy bank descriptors into structured merchant + category data |
-| [axxion-repair-audit](https://github.com/MONISMALIK1/axxion-repair-audit) | Explainable pre-payout repair-estimate leakage scorer for UAE motor claims |
-| [ammar](https://github.com/MONISMALIK1/ammar) | Tower maintenance dispatch: triages the ticket queue, matches technicians, and reopens any drafted closure that cites a record it wasn't given. 34 tests, hermetic CI. |
-| [axxion-aios-orchestrator](https://github.com/MONISMALIK1/axxion-aios-orchestrator) | Runnable reference implementation of an agentic claims operating system — intake, routing, scoped agents, grounded verification, risk-tiered human gate, hash-chained audit trail |
-| [uae-startup-solutions](https://github.com/MONISMALIK1/uae-startup-solutions) | Ten researched problems across UAE startups (Stake, Huspy, Bayzat, Sarwa, Mal, and more) each solved with a compact explainable engine — CBUAE mortgage pre-underwriting, AAOIFI Shariah screening, grounded claims agents |
-| [motor-issuance-two-minute-bind](https://github.com/MONISMALIK1/motor-issuance-two-minute-bind) | Agent-assisted motor-insurance application flow: a clickable eight-screen prototype and a timeline putting a bound policy at ~1:14, with an honest P50/P90 account of where UAE PASS and 3DS blow the budget |
-| [property-finder-trust-score](https://github.com/MONISMALIK1/property-finder-trust-score) | Explainable Listing Trust Score for Dubai real estate — perceptual-hash duplicate detection, bait-price outlier tests, CLIP photo-description mismatch; ships as CLI, API, and dashboard |
-
-> Note: these are independent, unaffiliated concept prototypes — not official products of the companies named, and built only on public information.
-
-## AI safety and governance layers
-
-[ai-employee-guard](https://github.com/MONISMALIK1/ai-employee-guard) — a safety layer for AI agents given real authority: only asserts facts on record, only executes allowlisted actions, and hands off to a human when nothing on file resolves the request. Full audit trail. · [shariah-guard](https://github.com/MONISMALIK1/shariah-guard) — a compliance layer for AI-native financial products: grounds every Shariah-relevant AI output and escalates to a human board instead of improvising
-
-## Production agent pipelines (LangGraph)
-
-[langgraph-fraud-detection](https://github.com/MONISMALIK1/langgraph-fraud-detection) — tiered fraud-detection agent: rule engine, anomaly scoring, and a Claude analyst for gray-zone transactions · [data-refinery](https://github.com/MONISMALIK1/data-refinery) — turns messy mixed-format files into governed, PII-safe, AI-ready datasets, with a DuckDB warehouse, local vector index, quarantine, and lineage · [extended-stay-booking-agent](https://github.com/MONISMALIK1/extended-stay-booking-agent) — conversational booking for 30-365 night furnished stays, built two-brain so the LLM handles the conversation and never touches a price
-
-## Research papers, implemented from scratch (zero dependencies)
-
-**RAG:** [rag](https://github.com/MONISMALIK1/rag) (Lewis et al., 2020) · [self_rag](https://github.com/MONISMALIK1/self_rag) · [corrective_rag](https://github.com/MONISMALIK1/corrective_rag) · [hyde](https://github.com/MONISMALIK1/hyde) — also [rag-langchain-demo](https://github.com/MONISMALIK1/rag-langchain-demo), the same pattern built on LangChain + Claude
-
-**Agents & reasoning:** [react_agent](https://github.com/MONISMALIK1/react_agent) · [reflexion](https://github.com/MONISMALIK1/reflexion) · [rewoo](https://github.com/MONISMALIK1/rewoo) · [pal](https://github.com/MONISMALIK1/pal) · [self_consistency](https://github.com/MONISMALIK1/self_consistency) · [chain_of_verification](https://github.com/MONISMALIK1/chain_of_verification) · [mixture_of_agents](https://github.com/MONISMALIK1/mixture_of_agents) · [dev_team](https://github.com/MONISMALIK1/dev_team) (multi-agent SWE team)
-
-**Algorithms:** [hyperloglog](https://github.com/MONISMALIK1/hyperloglog) (Flajolet et al., 2007) · [minhash_lsh](https://github.com/MONISMALIK1/minhash_lsh) (MinHash + LSH banding)
-
-## Developer tools for LLM systems
-
-[prompt-guard](https://github.com/MONISMALIK1/prompt-guard) — prompt-injection detection · [agent-watchdog](https://github.com/MONISMALIK1/agent-watchdog) — loop detector + cost kill switch for agents · [prompt-sentinel](https://github.com/MONISMALIK1/prompt-sentinel) — git-native prompt regression testing · [migration-guard](https://github.com/MONISMALIK1/migration-guard) · [stripe-reconciler](https://github.com/MONISMALIK1/stripe-reconciler) · [api-breakcheck](https://github.com/MONISMALIK1/api-breakcheck) · [env-sentinel](https://github.com/MONISMALIK1/env-sentinel) · [prompt-forge](https://github.com/MONISMALIK1/prompt-forge) — expands a rough task description into a senior-engineer-quality prompt · [taskforge](https://github.com/MONISMALIK1/taskforge) — agent backend that executes a plain-English task with real tools (HTTP, file I/O, shell); FastAPI + Docker
-
-## Low-resource NLP
-
-Kashmiri-tts-model — text-to-speech for Kashmiri, a low-resource language
-
-## Computer vision
-
-[bioscan-ar](https://github.com/MONISMALIK1/bioscan-ar) — real-time anatomical AR mirror: webcam pose tracking drives a procedural render of a full skeleton, organs with a beating heart on a real cardiac cycle, and the arterial/venous trees down to peripheral branches
+</details>
 
 ---
 
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white)
