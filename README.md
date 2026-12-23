@@ -15,7 +15,7 @@
 | Project | What it is |
 |---|---|
 | **[transformer-rs](https://github.com/MONISMALIK1/transformer-rs)** | An LLM inference engine in Rust with hand-written math and no ML framework. It runs Qwen2.5-7B from a 4-bit GGUF file: parser, dequantization, tokenizer, attention, KV cache and sampling. Decodes at about 4 s per token on an 8 GB M1; a logit-level check against llama.cpp is still to do. |
-| **[topology-bench](https://github.com/MONISMALIK1/topology-bench)** | Does wiring agents together beat one agent, once you count the cost? Runs the same tasks through a single agent, a pipeline, an orchestrator and a debate, then compares success rate, cost and time with paired exact tests. 58 offline tests. |
+| **[topology-bench](https://github.com/MONISMALIK1/topology-bench)** | Does wiring agents together beat one agent, once you count the cost? Runs the same tasks through a single agent, a pipeline, an orchestrator and a debate, then compares success rate, cost and time with paired exact tests. 65 offline tests and CI. |
 | **[fincakg-lite](https://github.com/MONISMALIK1/fincakg-lite)** | A re-implementation of a financial causality knowledge-graph paper (Xu & Ichise, JSAI 2024), extended with edge-level scoring. In a pilot on 33 hand-labelled sentences, adding the ontology raised recall from 55% to 86% while precision fell from 76% to 70%. |
 | **[uae-agentic-systems](https://github.com/MONISMALIK1/uae-agentic-systems)** | Agents for UAE operational problems such as construction permits, traffic-fine attribution, Emiratisation targets and district-cooling bills. Plain Python computes every figure; a gate checks the model's draft against that evidence. Uses synthetic data. |
 | **[data-refinery](https://github.com/MONISMALIK1/data-refinery)** | A LangGraph pipeline that turns mixed CSVs, PDFs and emails into typed DuckDB tables and a searchable index, with personal data redacted and uncertain files held for review. 34 offline tests and CI. |
@@ -25,7 +25,7 @@
 - **SurfSense** (merged): [send no citation rules when retrieval finds nothing](https://github.com/MODSetter/SurfSense/pull/2028)
 - **TruLens** (in review): [instruction-retention metric for conversations](https://github.com/truera/trulens/pull/2924)
 
-## Finance, insurance and compliance
+## Finance, insurance and property
 
 Prototypes built on public information and demo data. They are independent work, not products of any company named in them.
 
@@ -33,6 +33,9 @@ Prototypes built on public information and demo data. They are independent work,
 - [langgraph-fraud-detection](https://github.com/MONISMALIK1/langgraph-fraud-detection): rules and anomaly scoring first, with a Claude analyst only for unclear cases
 - [vehicle-claims-demo](https://github.com/MONISMALIK1/vehicle-claims-demo): full-stack demo of UAE motor claims and underwriting, with human approval by risk level
 - [klaim-denial-shield](https://github.com/MONISMALIK1/klaim-denial-shield): checks UAE health claims for likely denial reasons before submission
+- [tabby-settlement-reconciler](https://github.com/MONISMALIK1/tabby-settlement-reconciler): finds missing payouts, wrong fees and duplicate settlements in BNPL reports
+- [property-finder-trust-score](https://github.com/MONISMALIK1/property-finder-trust-score): flags duplicate-photo and bait-price property listings
+- [extended-stay-booking-agent](https://github.com/MONISMALIK1/extended-stay-booking-agent): LangGraph booking chat where plain Python computes every price
 - [shariah-guard](https://github.com/MONISMALIK1/shariah-guard): grounds Shariah-related AI answers in sources and escalates to a human board
 - [quant-agent](https://github.com/MONISMALIK1/quant-agent): paper-trading research system; its README reports that the edge is not yet statistically significant
 
